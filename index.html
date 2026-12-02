@@ -1,11 +1,15 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NK Auto Repairs | Professional Vehicle Repairs</title>
+
+<title>NK Auto Repairs | Johannesburg</title>
+
+<meta name="description" content="NK Auto Repairs in Johannesburg. Professional routine maintenance, mechanical and electrical repairs, suspension repairs and gearbox repairs.">
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -13,158 +17,124 @@
     font-family: Arial, sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background: #101010;
     color: white;
-    line-height: 1.6;
 }
 
 header {
     background: #080808;
-    padding: 22px 8%;
+    padding: 22px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .logo {
     font-size: 25px;
     font-weight: bold;
-    color: #ffb000;
+    color: #ffae00;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffae00;
 }
 
 .hero {
-    min-height: 480px;
     padding: 100px 8%;
-    background: linear-gradient(90deg, #000, #292929);
-.hero {
-    min-height: 550px;
-    padding: 110px 8%;
+    min-height: 520px;
     display: flex;
     align-items: center;
-    background:
-        linear-gradient(90deg, #080808 20%, rgba(0,0,0,0.65)),
-        url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1600&q=85')
-        center/cover no-repeat;
+    background: #171717;
 }
 
 .hero-content {
-    max-width: 750px;
-}
-
-.hero-label {
-    color: #ffb000;
-    font-weight: bold;
-    letter-spacing: 3px;
-    font-size: 13px;
+    max-width: 650px;
 }
 
 .hero h1 {
-    font-size: 52px;
+    font-size: 55px;
     line-height: 1.15;
     margin: 20px 0;
 }
 
-.hero span {
-    color: #ffb000;
-    display: block;
+.hero h1 span {
+    color: #ffae00;
 }
 
 .hero p {
-    margin: 20px 0;
-    max-width: 550px;
+    color: #cccccc;
+    line-height: 1.8;
+    margin-bottom: 25px;
 }
 
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.secondary {
-    background: transparent;
-    border: 2px solid #ffb000;
-    color: white;
-}
-}
-
-.hero-label {
-    color: #ffb000;
-    font-weight: bold;
-    letter-spacing: 3px;
-    font-size: 13px;
-}
-
-.hero h1 {
-    font-size: 52px;
-    line-height: 1.15;
-    margin: 20px 0;
-}
-
-.hero span {
-    color: #ffb000;
-    display: block;
-}
-
-.hero p {
-    margin: 20px 0;
-    max-width: 550px;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.secondary {
-    background: transparent;
-    border: 2px solid #ffb000;
-    color: white;
-}
 .button {
     display: inline-block;
-    background: #ffb000;
+    padding: 15px 25px;
+    background: #ffae00;
     color: black;
-    padding: 13px 25px;
     text-decoration: none;
     font-weight: bold;
-    border-radius: 5px;
+    border-radius: 4px;
+    margin: 5px;
+}
+
+.button:hover {
+    background: white;
+}
+
+.hero-image {
+    width: 100%;
+    margin-top: 35px;
+    border-radius: 10px;
+    max-height: 350px;
+    object-fit: cover;
 }
 
 section {
-    padding: 65px 8%;
+    padding: 75px 8%;
 }
 
-.section-title {
+.title {
     text-align: center;
-    font-size: 32px;
-    margin-bottom: 35px;
-    color: #ffb000;
+    color: #ffae00;
+    font-size: 35px;
+    margin-bottom: 40px;
 }
 
 .services {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
 }
 
 .card {
     background: #202020;
-    padding: 28px;
+    padding: 30px;
     border-radius: 8px;
-    border-bottom: 3px solid #ffb000;
+    border-bottom: 3px solid #ffae00;
 }
 
 .card h3 {
-    margin-bottom: 12px;
-    color: #ffb000;
+    color: #ffae00;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cccccc;
+    line-height: 1.7;
 }
 
 .about {
@@ -175,182 +145,279 @@ section {
 .about p {
     max-width: 750px;
     margin: auto;
+    color: #cccccc;
+    line-height: 1.9;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
 .contact {
     text-align: center;
+    background: #191919;
 }
 
 .contact p {
-    margin: 12px;
+    margin: 15px;
+    line-height: 1.7;
+}
+
+.hours {
+    margin: 25px auto;
 }
 
 footer {
     background: #080808;
     text-align: center;
-    padding: 25px;
+    padding: 30px;
     color: #aaa;
 }
 
-@media(max-width: 600px) {
+@media(max-width: 650px) {
+
     header {
         flex-direction: column;
-        gap: 15px;
+        gap: 20px;
+    }
+
+    nav {
+        text-align: center;
     }
 
     nav a {
-        margin: 8px;
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        padding: 70px 7%;
     }
 
     .hero h1 {
-        font-size: 36px;
+        font-size: 38px;
     }
+
+    .title {
+        font-size: 28px;
+    }
+
 }
+
 </style>
 </head>
 
 <body>
 
 <header>
+
     <div class="logo">NK AUTO REPAIRS</div>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#services">Services</a>
         <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
         <a href="#contact">Contact</a>
     </nav>
+
 </header>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
+
     <div class="hero-content">
-        <p class="hero-label">NK AUTO REPAIRS | JOHANNESBURG</p>
 
         <h1>
-            Expert Vehicle Care.
-            <span>Reliable Automotive Solutions.</span>
+            Your Vehicle.
+            <span>Our Priority.</span>
         </h1>
 
         <p>
-            From routine maintenance to mechanical,
-            electrical, suspension and gearbox repairs,
-            we help keep your vehicle running smoothly.
+            Welcome to NK Auto Repairs.
+            Your automotive repair and maintenance
+            destination in Johannesburg.
         </p>
 
-        <div class="hero-buttons">
-            <a href="#services" class="button">Explore Our Services</a>
+        <a href="#services" class="button">
+            Explore Our Services
+        </a>
 
-            <a href="#contact" class="button secondary">
-                Contact Our Workshop
-            </a>
-        </div>
+        <a href="https://wa.me/27794693979"
+           class="button">
+            WhatsApp Us
+        </a>
+
+        <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1200"
+        alt="Automotive repair workshop">
+
     </div>
+
 </section>
 
+<!-- SERVICES -->
+
 <section id="services">
-    <h2 class="section-title">Our Services</h2>
+
+    <h2 class="title">Our Services</h2>
 
     <div class="services">
 
         <div class="card">
-            <h3>Mechanical Repairs</h3>
-            <p>Professional vehicle mechanical repair services.</p>
+            <h3>Routine Maintenance</h3>
+            <p>
+                Regular vehicle maintenance and servicing
+                to help keep your vehicle performing
+                efficiently.
+            </p>
         </div>
 
         <div class="card">
-            <h3>Vehicle Servicing</h3>
-            <p>Vehicle maintenance and routine servicing.</p>
+            <h3>Mechanical & Electrical</h3>
+            <p>
+                Mechanical and electrical vehicle
+                repairs and problem diagnosis.
+            </p>
         </div>
 
         <div class="card">
-            <h3>Engine Diagnostics</h3>
-            <p>Vehicle fault identification and diagnostics.</p>
+            <h3>Suspension Repairs</h3>
+            <p>
+                Suspension inspections and repairs
+                to help maintain vehicle stability
+                and handling.
+            </p>
         </div>
 
         <div class="card">
-            <h3>Brake Repairs</h3>
-            <p>Brake inspection, maintenance and repairs.</p>
+            <h3>Gearbox Repairs</h3>
+            <p>
+                Gearbox inspections, diagnosis
+                and repair services.
+            </p>
         </div>
 
     </div>
+
 </section>
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
-    <h2 class="section-title">About NK Auto Repairs</h2>
+
+    <h2 class="title">About NK Auto Repairs</h2>
+
     <p>
-        Welcome to NK Auto Repairs. We are focused on providing
-        reliable automotive repair and maintenance services.
-        Our goal is to keep vehicles safe, efficient and roadworthy.
+        NK Auto Repairs provides automotive repair
+        and maintenance services in Johannesburg,
+        Gauteng.
+
+        Our services include routine maintenance,
+        mechanical and electrical repairs,
+        suspension repairs and gearbox repairs.
+
+        We aim to help motorists keep their vehicles
+        in good working condition.
     </p>
+
 </section>
 
+<!-- GALLERY -->
+
+<section id="gallery">
+
+    <h2 class="title">Automotive Gallery</h2>
+
+    <div class="gallery">
+
+        <img
+        src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800"
+        alt="Car repair workshop">
+
+        <img
+        src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=800"
+        alt="Automotive mechanic">
+
+        <img
+        src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=800"
+        alt="Vehicle">
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
-    <h2 class="section-title">Get In Touch</h2>
 
-    <p>Need assistance with your vehicle?</p>
-    <p>Contact NK Auto Repairs today.</p>
+    <h2 class="title">Contact Us</h2>
 
-    <a href="https://wa.me/27XXXXXXXXX" class="button">
-        WhatsApp Us
+    <p>
+        Have a vehicle that needs attention?
+        Get in touch with NK Auto Repairs.
+    </p>
+
+    <p>
+        <strong>Address:</strong><br>
+        3–31 Subway Street,<br>
+        Johannesburg, Gauteng,<br>
+        2001, South Africa.
+    </p>
+
+    <p>
+        <strong>Telephone:</strong><br>
+        +27 79 469 3979
+    </p>
+
+    <div class="hours">
+
+        <h3>Business Hours</h3>
+
+        <p>Monday – Friday: 08:00 – 17:00</p>
+        <p>Saturday: 09:00 – 15:00</p>
+        <p>Sunday: 09:00 – 16:00</p>
+
+    </div>
+
+    <a href="tel:+27794693979" class="button">
+        Call Us
     </a>
-</section>
-
-<footer>
-    <p>© 2026 NK Auto Repairs. All Rights Reserved.</p>
-    <p>Website developed by WIJOS Digital Solutions.</p>
-</footer>
-
-</body>
-</html>
-<section class="contact" id="contact">
-    <h2 class="section-title">Contact NK Auto Repairs</h2>
-
-    <p>📍 3–31 Subway Street, Johannesburg, Gauteng, 2001</p>
-
-    <p>📞 +27 79 469 3979</p>
-
-    <p>🕒 Business Hours</p>
-
-    <p>Monday – Friday: 08:00 – 17:00</p>
-    <p>Saturday: 09:00 – 15:00</p>
-    <p>Sunday: 09:00 – 16:00</p>
-
-    <br>
 
     <a href="https://wa.me/27794693979" class="button">
         WhatsApp Us
     </a>
 
-    <br><br>
-
     <a href="https://www.google.com/maps/search/?api=1&query=3-31+Subway+Street+Johannesburg+Gauteng+2001"
-       class="button" target="_blank">
-        Find Our Workshop
+       class="button">
+        Find Us
     </a>
+
 </section>
-<section id="services">
-    <h2 class="section-title">Our Automotive Services</h2>
 
-    <div class="services">
+<footer>
 
-        <div class="card">
-            <h3>🔧 Routine Maintenance</h3>
-            <p>Keep your vehicle performing at its best with routine maintenance, servicing and preventative care.</p>
-        </div>
+    <p>
+        © 2026 NK Auto Repairs.
+        All Rights Reserved.
+    </p>
 
-        <div class="card">
-            <h3>⚙️ Mechanical & Electrical</h3>
-            <p>Professional mechanical and electrical repairs to help identify and resolve vehicle problems.</p>
-        </div>
+    <p>
+        Website developed by WIJOS Digital Solutions.
+    </p>
 
-        <div class="card">
-            <h3>🚘 Suspension Repairs</h3>
-            <p>Suspension inspections and repairs to help maintain vehicle stability, comfort and handling.</p>
-        </div>
+</footer>
 
-        <div class="card">
-            <h3>🔩 Gearbox Repairs</h3>
-            <p>Gearbox inspection, diagnosis and repair to help keep your vehicle running smoothly.</p>
-        </div>
-
-    </div>
-</section
+</body>
+</html>
